@@ -89,21 +89,3 @@ server {
 ```
 
 and go to what you set in your server\_name field and it should just work
-
-
-## Contributing
-
-After you have cloned this repo, run this setup script to set up your machine
-with the necessary dependencies to run and test this app:
-
-    % ./bin/setup
-
-It assumes you have a machine equipped with Ruby, Postgres, etc. If not, set up
-your machine with [this script].
-
-[this script]: https://github.com/thoughtbot/laptop
-
-PRs are welcome!
-
-MIT License
-
